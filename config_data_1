@@ -1,0 +1,14 @@
+{
+  "lite_model_name": "veo-3.1-lite-low-priority",
+  "omni_model_name": "omni-flash-1.2",
+  "daily_count_lite": 15,
+  "daily_count_omni": 5,
+  "lite_image_model_name": "nano-banana-2-lite",
+  "pro_image_model_name": "nano-banana-2",
+  "lite_duration": 8,
+  "omni_duration": 10,
+  "daily_count_image": 15,
+  "omni_mails": [
+    "maidbe4391@gmail.com"
+  ]
+}
