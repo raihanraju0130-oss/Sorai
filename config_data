@@ -1,11 +1,11 @@
 {
     "lite_model_name": "omni-flash-1.2",
-    "omni_model_name": "veo-3.1-lite",
+    "omni_model_name": "veo-3.1-lite-low-priority",
     "daily_count_lite": 15,
     "daily_count_omni": 5,
     "lite_duration": 8,
     "omni_duration": 10,
     "omni_mails": [
-        "raihan.twinbit@gmail.com"
+        "maidbe4391@gmail.com"
     ]
 }
