@@ -1,6 +1,6 @@
 {
     "lite_model_name": "omni-flash-1.2",
-    "omni_model_name": "veo-3.1-lite-low-priority",
+    "omni_model_name": "veo-3.1-lite",
     "daily_count_lite": 15,
     "daily_count_omni": 5,
     "lite_duration": 8,
